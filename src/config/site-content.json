@@ -16,9 +16,9 @@
 	},
 	"theme": {
 		"colorBrand": "#60c8a9",
+		"colorBrandSecondary": "#76c7cd",
 		"colorPrimary": "#173f3e",
 		"colorSecondary": "#729792",
-		"colorBrandSecondary": "#76c7cd",
 		"colorBg": "#c8eee1",
 		"colorBorder": "#ffffff",
 		"colorCard": "#ffffff99",
@@ -39,8 +39,14 @@
 	],
 	"currentBackgroundImageId": "",
 	"enableBackgroundImage": false,
-	"musicTracks": [],
-	"enableMusic": false,
+	"musicTracks": [
+		{
+			"id": "f1cb86332a5b6585",
+			"url": "/music/f1cb86332a5b6585.mp3",
+			"title": "Symphony no. 5 in Cm, Op. 67 - II. Andante con moto (For Recorder Ensemble - Papalin)"
+		}
+	],
+	"enableMusic": true,
 	"avatarUrl": "",
 	"showNutrientLines": true,
 	"enableHomeArtCard": false,
