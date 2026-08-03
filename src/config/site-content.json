@@ -1,0 +1,71 @@
+{
+	"meta": {
+		"title": "Growth Log",
+		"description": "个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
+		"username": "Lila"
+	},
+	"ecosystemPalette": {
+		"ink": "#173f3e",
+		"mutedInk": "#729792",
+		"mint": "#a8e3cf",
+		"mintDeep": "#60c8a9",
+		"mintSoft": "#c8eee1",
+		"sun": "#ffae42",
+		"drop": "#76c7cd",
+		"cardGlassOpacity": 0.6
+	},
+	"theme": {
+		"colorBrand": "#60c8a9",
+		"colorPrimary": "#173f3e",
+		"colorSecondary": "#729792",
+		"colorBrandSecondary": "#76c7cd",
+		"colorBg": "#c8eee1",
+		"colorBorder": "#ffffff",
+		"colorCard": "#ffffff99",
+		"colorArticle": "#ffffffcc"
+	},
+	"backgroundColors": [
+		"#f7da3987",
+		"#8fdbe9",
+		"#fffef8"
+	],
+	"artImages": [],
+	"currentArtImageId": "",
+	"backgroundImages": [
+		{
+			"id": "",
+			"url": ""
+		}
+	],
+	"currentBackgroundImageId": "",
+	"enableBackgroundImage": false,
+	"musicTracks": [],
+	"enableMusic": false,
+	"avatarUrl": "",
+	"showNutrientLines": true,
+	"enableHomeArtCard": false,
+	"socialButtons": [
+		{
+			"id": "github",
+			"type": "github",
+			"value": "https://github.com/ManmanLu67",
+			"label": "Github",
+			"order": 3
+		},
+		{
+			"id": "email",
+			"type": "email",
+			"value": "a17779650817@163.com",
+			"label": "",
+			"order": 1
+		}
+	],
+	"summaryInContent": false,
+	"isCachePem": false,
+	"hideEditButton": false,
+	"enableCategories": true,
+	"beian": {
+		"text": "",
+		"link": ""
+	}
+}

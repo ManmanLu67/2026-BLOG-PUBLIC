@@ -1,0 +1,306 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Suni.Garden - Recommended Sharing</title>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "inverse-primary": "#a8e3cf",
+                      "on-tertiary": "#ffffff",
+                      "secondary": "#ffae42",
+                      "on-tertiary-fixed": "#173f3e",
+                      "on-tertiary-fixed-variant": "#4a7a7e",
+                      "background": "#f7fbf9",
+                      "outline": "#729792",
+                      "inverse-surface": "#173f3e",
+                      "on-secondary-fixed": "#5c3a10",
+                      "on-secondary-container": "#ff8a3d",
+                      "outline-variant": "#b8d4ce",
+                      "on-secondary": "#ffffff",
+                      "surface-variant": "#d0ebe2",
+                      "surface-dim": "#c8eee1",
+                      "inverse-on-surface": "#eef8f3",
+                      "surface-tint": "#60c8a9",
+                      "on-background": "#173f3e",
+                      "surface-container-low": "#eef8f3",
+                      "primary-fixed": "#c8eee1",
+                      "primary-fixed-dim": "#a8e3cf",
+                      "on-tertiary-container": "#5a9a9e",
+                      "on-primary-fixed": "#173f3e",
+                      "secondary-fixed-dim": "#ffae42",
+                      "on-secondary-fixed-variant": "#e08a30",
+                      "primary": "#60c8a9",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary-fixed": "#ffe4c4",
+                      "primary-container": "#a8e3cf",
+                      "surface-container-highest": "#d0ebe2",
+                      "surface-container": "#e6f5ef",
+                      "surface-bright": "#f7fbf9",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "error": "#ba1a1a",
+                      "secondary-container": "#ffc078",
+                      "on-primary-fixed-variant": "#173f3e",
+                      "on-primary": "#ffffff",
+                      "tertiary-fixed": "#b8e4e8",
+                      "tertiary": "#76c7cd",
+                      "on-primary-container": "#173f3e",
+                      "on-error": "#ffffff",
+                      "on-surface": "#173f3e",
+                      "surface": "#f7fbf9",
+                      "tertiary-container": "#b8e4e8",
+                      "on-surface-variant": "#729792",
+                      "surface-container-high": "#dceee6",
+                      "tertiary-fixed-dim": "#76c7cd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "node-gap": "2rem",
+                      "container-padding": "1.5rem",
+                      "safe-margin": "3rem"
+              },
+              "fontFamily": {
+                      "headline-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "label-sm": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg-mobile": [
+                              "Hanken Grotesk"
+                      ],
+                      "headline-lg": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-md": [
+                              "Hanken Grotesk"
+                      ],
+                      "body-lg": [
+                              "Hanken Grotesk"
+                      ]
+              },
+              "fontSize": {
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-sm": [
+                              "13px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "letterSpacing": "0px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            background-image: radial-gradient(circle at 15% 50%, theme('colors.tertiary-container/30'), transparent 40%),
+                              radial-gradient(circle at 85% 30%, theme('colors.primary-container/20'), transparent 50%);
+            min-height: 100vh;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 8px 32px 0 rgba(27, 107, 79, 0.05);
+        }
+
+        .pebble-button {
+            background: linear-gradient(135deg, #f7fbf9 0%, #eef8f3 100%), theme('colors.tertiary-container/80'));
+            backdrop-filter: blur(10px);
+            border: 1px solid theme('colors.on-primary/50');
+            box-shadow: inset 0 2px 4px rgba(255, 255, 255, 0.5), 0 4px 12px rgba(27, 107, 79, 0.1);
+        }
+
+        /* Ambient floating animation */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        .floating-delay-1 {
+            animation: float 7s ease-in-out infinite 1s;
+        }
+        .floating-delay-2 {
+            animation: float 8s ease-in-out infinite 2s;
+        }
+    </style>
+<style data-visual-diff-override>
+html, body {
+  background: #f7fbf9 !important;
+  background-image: none !important;
+}
+.ambient-glow { opacity: 0.15 !important; }
+</style></head>
+<body class="text-on-background overflow-x-hidden relative"><aside class="fixed left-0 top-0 h-full w-72 flex-col p-8 z-40 hidden lg:flex bg-surface-container-low/60 backdrop-blur-xl border-r border-outline-variant/20 shadow-primary/5 shadow-2xl rounded-r-full mt-20">
+<div class="mb-12 flex flex-col items-center">
+<div class="w-24 h-24 rounded-full bg-primary-container/50 mb-4 flex items-center justify-center overflow-hidden border border-white/50" style="border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;">
+<img alt="Suni Avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARvEpLre5WWa-PPHKA5-LncRrVZP9kPrEUP0wvP5rr4RgIVYv5wkZkYUjqOfdAt6WNXXNRuOHK_BDB0T8i8H8X-IqjOxN2eGfieH89lTfys1iHBQD6D2hg2zs1dvqj-ECsWoVgILTYqPCIekc4VB_ItYaK26h3mM7Z7zbPwHdi_1Jtn085ElJ349WUvlCeMnvRnWMinxOCcIMAbGbIHlsKfjAvftYCR3qvCOxvhAdG9k94RDZnsfofQw">
+</div>
+<h2 class="text-headline-md font-headline-md text-primary font-bold">Suni</h2>
+<p class="text-label-sm font-label-sm text-on-surface-variant tracking-wider uppercase mt-1">Digital Gardener</p>
+</div>
+<ul class="space-y-4 flex-grow">
+<li class="">
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full text-label-sm font-label-sm uppercase tracking-wider group" href="#">
+<span class="material-symbols-outlined text-primary/70 group-hover:text-primary">bubble_chart</span>
+<span class="">Ecosystem</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full text-label-sm font-label-sm uppercase tracking-wider group" href="#">
+<span class="material-symbols-outlined text-primary/70 group-hover:text-primary">auto_stories</span>
+<span class="">Archives</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center space-x-4 bg-primary-container/40 text-on-primary-container font-bold rounded-full py-3 px-6 text-label-sm font-label-sm uppercase tracking-wider group" href="#">
+<span class="material-symbols-outlined text-primary">history_edu</span>
+<span class="">Story</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full text-label-sm font-label-sm uppercase tracking-wider group" href="#">
+<span class="material-symbols-outlined text-primary/70 group-hover:text-primary">info</span>
+<span class="">Colophon</span>
+</a>
+</li>
+<li class="">
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full text-label-sm font-label-sm uppercase tracking-wider group" href="#">
+<span class="material-symbols-outlined text-primary/70 group-hover:text-primary">settings</span>
+<span class="">Settings</span>
+</a>
+</li>
+</ul>
+<div class="mt-auto pt-8">
+<button class="w-full py-3 px-6 bg-primary text-on-primary rounded-full hover:bg-on-primary-fixed-variant transition-colors text-label-sm font-label-sm uppercase tracking-wider shadow-lg shadow-primary/20">
+Get in Touch
+</button>
+</div>
+</aside>
+<!-- Connecting lines (svg background) -->
+<svg class="fixed inset-0 w-full h-full pointer-events-none z-[-1] opacity-20" xmlns="http://www.w3.org/2000/svg">
+<path d="M -100 200 Q 300 100 600 400 T 1200 300" fill="transparent" stroke="theme('colors.tertiary')" stroke-width="1"></path>
+<path d="M 1200 600 Q 800 700 500 500 T -100 400" fill="transparent" stroke="theme('colors.primary')" stroke-width="1"></path>
+</svg>
+<!-- TopNavBar -->
+<!-- Main Content -->
+<main class="pb-safe-margin px-container-padding max-w-7xl mx-auto min-h-screen py-safe-margin lg:ml-72">
+<header class="text-center mb-16 relative z-10">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4 drop-shadow-sm">Curated Tools &amp; Inspiration</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">A collection of resources, seeds of thought, and digital implements to nurture your own creative ecosystem.</p>
+</header>
+<!-- Node Cluster Layout (Grid fallback for structure) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-node-gap relative z-10">
+<!-- Card 1 -->
+<div class="glass-card p-8 hover:scale-[1.02] transition-transform duration-500 flex flex-col items-start floating relative overflow-hidden group bg-surface/40 backdrop-blur-xl border border-white/60" style="border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%;">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Figma Ethereal Kit</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A delicate UI kit focusing on glassmorphism, organic shapes, and minimalist nature themes. Perfect for planting new digital ideas.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass-card p-8 hover:scale-[1.02] transition-transform duration-500 flex flex-col items-start floating relative overflow-hidden group bg-surface/40 backdrop-blur-xl border border-white/60" style="border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%;">
+<div class="absolute inset-0 bg-gradient-to-bl from-tertiary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">The Botany of Desire</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Michael Pollan's exploration of how plants have shaped human history and desires. A philosophical root system for thinkers.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass-card p-8 hover:scale-[1.02] transition-transform duration-500 flex flex-col items-start floating relative overflow-hidden group bg-surface/40 backdrop-blur-xl border border-white/60" style="border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%;">
+<div class="absolute inset-0 bg-gradient-to-t from-secondary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Mindful Growth App</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">An application that uses branching tree visualisations to track personal habits and daily reflections in a calm space.</p>
+</div>
+<!-- Card 4 -->
+<div class="glass-card p-8 hover:scale-[1.02] transition-transform duration-500 flex flex-col items-start floating relative overflow-hidden group bg-surface/40 backdrop-blur-xl border border-white/60" style="border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%;">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Tailwind Flow Plugins</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A set of utility classes designed specifically to create fluid, organic layouts that break the rigid grid structure.</p>
+</div>
+<!-- Card 5 -->
+<div class="glass-card p-8 hover:scale-[1.02] transition-transform duration-500 flex flex-col items-start floating relative overflow-hidden group bg-surface/40 backdrop-blur-xl border border-white/60" style="border-radius: 60% 40% 70% 30% / 40% 60% 30% 70%;">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-3">Generative Art Shaders</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A collection of WebGL shaders that create slow, blooming floral patterns for ambient website backgrounds.</p>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-safe-margin bg-transparent bg-gradient-to-t from-surface-container-low to-transparent relative z-20">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-padding gap-4 max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md text-primary opacity-80 hover:opacity-100 transition-opacity">
+                Suni.Garden
+            </div>
+<div class="flex gap-6 items-center">
+<a class="font-label-sm text-label-sm text-tertiary text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-label-sm text-label-sm text-tertiary text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-tertiary text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">RSS</a>
+</div>
+<div class="font-label-sm text-label-sm text-tertiary text-on-surface-variant opacity-80">
+                © 2024 Cultivated by Suni
+            </div>
+</div>
+</footer>
+
+
+</body></html>

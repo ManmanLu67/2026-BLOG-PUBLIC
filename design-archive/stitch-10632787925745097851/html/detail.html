@@ -1,0 +1,269 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Article Detail - Suni Ecosystem</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#3f4943",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#ebf1ff",
+                        "surface-dim": "#ccdbf4",
+                        "primary-fixed": "#a6f2cf",
+                        "secondary-fixed-dim": "#fcb973",
+                        "surface-variant": "#d5e3fd",
+                        "tertiary-container": "#c0ebef",
+                        "on-secondary-container": "#79490b",
+                        "primary": "#1b6b4f",
+                        "surface-container-high": "#dde9ff",
+                        "on-primary-fixed": "#002115",
+                        "surface-container-highest": "#d5e3fd",
+                        "secondary": "#855316",
+                        "inverse-surface": "#233144",
+                        "tertiary": "#3d6568",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#002022",
+                        "surface-container-low": "#eff4ff",
+                        "on-secondary-fixed": "#2c1600",
+                        "surface-tint": "#1b6b4f",
+                        "on-primary-fixed-variant": "#00513a",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#683c00",
+                        "surface": "#f8f9ff",
+                        "inverse-primary": "#8bd6b4",
+                        "on-background": "#0d1c2f",
+                        "surface-bright": "#f8f9ff",
+                        "primary-container": "#a7f3d0",
+                        "surface-container": "#e6eeff",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#0d1c2f",
+                        "secondary-container": "#ffbc76",
+                        "tertiary-fixed-dim": "#a4ced2",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffdcbd",
+                        "outline-variant": "#bec9c2",
+                        "on-primary-container": "#247156",
+                        "tertiary-fixed": "#c0eaee",
+                        "primary-fixed-dim": "#8bd6b4",
+                        "on-tertiary-fixed-variant": "#244d50",
+                        "outline": "#6f7973",
+                        "on-tertiary-container": "#436b6f",
+                        "background": "#f8f9ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "blob": "40% 60% 70% 30% / 40% 50% 60% 50%",
+                        "blob-2": "60% 40% 30% 70% / 60% 30% 70% 40%",
+                        "blob-3": "50% 50% 20% 80% / 25% 80% 20% 75%"
+                    },
+                    "spacing": {
+                        "node-gap": "2rem",
+                        "safe-margin": "3rem",
+                        "container-padding": "1.5rem"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #f8f9ff;
+            background-image: radial-gradient(circle at 50% 50%, rgba(167, 243, 208, 0.1) 0%, transparent 60%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 8px 32px 0 rgba(167, 243, 208, 0.2);
+        }
+
+        .pebble-btn {
+            background: linear-gradient(135deg, rgba(167, 243, 208, 0.6) 0%, rgba(192, 235, 239, 0.6) 100%);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.9);
+            box-shadow: 0 4px 16px rgba(27, 107, 79, 0.1), inset 0 2px 4px rgba(255, 255, 255, 0.5);
+            transition: all 0.3s ease;
+        }
+
+        .pebble-btn:hover {
+            transform: scale(1.05) translateY(-2px);
+            box-shadow: 0 8px 24px rgba(27, 107, 79, 0.15), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+        }
+
+        .ambient-glow {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(167, 243, 208, 0.4) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .connecting-line {
+            position: absolute;
+            background: rgba(27, 107, 79, 0.15);
+            z-index: -1;
+        }
+        
+        .blob-shape {
+            animation: morph 8s ease-in-out infinite;
+        }
+
+        @keyframes morph {
+            0% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+            67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+            100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        }
+    </style>
+</head>
+<body class="text-on-surface antialiased relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Ambient Background Glows -->
+<div class="ambient-glow top-20 left-20"></div>
+<div class="ambient-glow bottom-20 right-20" style="background: radial-gradient(circle, rgba(192, 235, 239, 0.4) 0%, transparent 70%);"></div>
+<!-- Main Navigation (Suppressed for Article Detail flow, providing Back button instead) -->
+<div class="fixed top-8 left-safe-margin z-50">
+<a class="pebble-btn rounded-blob px-6 py-3 flex items-center gap-2 text-primary font-label-sm hover:text-on-primary-container cursor-pointer" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            Back to Hub
+        </a>
+</div>
+<!-- Top App Bar (Modified for reading mode context) -->
+<header class="fixed top-0 left-0 w-full z-40 flex justify-between items-center px-safe-margin py-4 bg-surface/10 backdrop-blur-sm transition-all duration-300">
+<div class="w-full max-w-4xl mx-auto flex justify-end">
+<div class="flex gap-4">
+<button aria-label="Share" class="pebble-btn rounded-full w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">share</span>
+</button>
+<button aria-label="Bookmark" class="pebble-btn rounded-full w-10 h-10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">bookmark_border</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-24 px-container-padding relative z-10 flex flex-col items-center">
+<!-- Article Container -->
+<article class="glass-panel rounded-3xl w-full max-w-4xl p-8 md:p-16 relative">
+<!-- Floating Decorative Elements -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-secondary-fixed-dim/20 rounded-blob-2 blur-xl z-[-1]"></div>
+<div class="absolute -bottom-16 -left-10 w-40 h-40 bg-primary-container/30 rounded-blob-3 blur-2xl z-[-1]"></div>
+<header class="mb-12 text-center md:text-left border-b border-outline-variant/20 pb-8">
+<div class="flex items-center justify-center md:justify-start gap-4 mb-6">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm uppercase tracking-widest text-[10px]">Digital Garden</span>
+<span class="text-on-surface-variant font-label-sm">Oct 24, 2024</span>
+<span class="text-on-surface-variant font-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">timer</span> 8 min read
+                    </span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">Cultivating Curiosity in the Digital Age</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">A meditation on building sustainable ecosystems for personal knowledge management and creative output.</p>
+<div class="mt-8 flex items-center gap-4 justify-center md:justify-start">
+<img class="w-12 h-12 rounded-full border-2 border-surface object-cover" data-alt="A small, circular avatar portrait of an ethereal digital persona, glowing softly with mint and cyan hues against a pale background. Highly detailed, soft lighting, calm mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx-xxgm1gwUpt5Cz0qJf82jLdNRBe8pDhOf8N5PcG3X5LWc6J0u7oqxm2dPfn-ibPnublgi1ETMbbyR2C5CspUoNOJz2zS3LbnSmkWcjxws5GvqeG71UI0WawzbbeJFkdnrL45Evl0l9ZI-7iY_NdNQjEGMQ8IK_vY6TjKHsu9xgFJaTC8i9NaWJWlIGXlGzAIcpoXqHPlFx4L_erNIRfWjtV2BZafvoGoP50df3-1c64PjesL4Zwnxw">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface">Suni</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Digital Gardener</p>
+</div>
+</div>
+</header>
+<div class="prose prose-lg max-w-none text-on-surface font-body-md leading-relaxed space-y-8">
+<p class="text-xl text-primary font-medium">The concept of a digital garden isn't just a metaphor; it's a structural approach to how we nurture thoughts online.</p>
+<p>In the vast expanse of the internet, we often treat information as fleeting streams—feeds that wash over us and disappear. A garden, conversely, implies space, time, and intentional cultivation. It allows for ideas to exist in various states of maturity: from seeds (raw notes) to seedlings (developing thoughts) to evergreens (polished essays).</p>
+<div class="my-12 relative w-full h-80 rounded-2xl overflow-hidden glass-panel flex items-center justify-center group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-700 mix-blend-multiply" data-alt="A minimalist digital art piece showing delicate, glowing botanical structures resembling glass ferns or neural networks floating in a bright, ethereal white space with soft mint and cyan rim lighting. Ethereal, serene, high-tech nature." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAp3IjK3ITHu2ASL9S_zbMT2wqSYvxcqp-3-lCKURrtqV5awX83_pYHCEzjCD6SZ3Uqb89egq2d7hgAqAp2_tB-3GFzuhrfprEiE4O_TX0k2VIVqz_DF08tlNf-3DYOoa3SOBllgLWel6P2Ks_ENOz0T8evRnEA-Lms2tDmB3Xd6iuOh-afYnMi5EYBNdjvBbIw3Hd9s36cnR20ccu7UqyCfIo4JLAiLF1ngbWJ8RcwjaNfsOaA2-MlVQ">
+<div class="absolute inset-0 bg-gradient-to-t from-surface/80 to-transparent"></div>
+<p class="relative z-10 font-label-sm text-primary tracking-widest uppercase bg-surface/50 backdrop-blur-md px-4 py-2 rounded-full border border-outline-variant/30">Visualizing the Ecosystem</p>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mt-12 mb-6">The Architecture of Serendipity</h2>
+<p>Designing interfaces for these spaces requires a departure from rigid grids. By employing organic layouts and glassmorphic elements, we signal to the user that this is a living environment. Connecting lines between nodes suggest relationships rather than strict hierarchies, mimicking the associative way our brains naturally recall information.</p>
+<blockquote class="pl-6 border-l-4 border-primary-container italic text-tertiary my-8 font-body-lg">
+                    "We shape our tools and thereafter our tools shape us. An organic interface encourages organic thought."
+                </blockquote>
+<p>When implementing these systems, consider the visual weight of elements. Hover states shouldn't just change color; they should breathe—subtly shifting shape or glowing gently, acknowledging the user's presence without demanding urgency.</p>
+<ul class="list-disc pl-6 space-y-4 text-on-surface-variant">
+<li>Prioritize bidirectional linking to map organic thought paths.</li>
+<li>Use translucency to create depth without occlusion.</li>
+<li>Allow the interface to recede when the user is focused on consumption.</li>
+</ul>
+</div>
+</article>
+<!-- Related Content (Orbiting Nodes) -->
+<section class="mt-24 w-full max-w-5xl relative">
+<h3 class="text-center font-headline-md text-headline-md text-primary mb-16 relative z-10">Explore the Ecosystem</h3>
+<div class="flex flex-col md:flex-row justify-center items-center gap-12 md:gap-24 relative">
+<!-- Connecting lines (visible on desktop) -->
+<div class="hidden md:block absolute top-1/2 left-1/4 right-1/4 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent z-0"></div>
+<!-- Node 1 -->
+<a class="group relative z-10 flex flex-col items-center" href="#">
+<div class="w-32 h-32 rounded-blob bg-tertiary-container/40 backdrop-blur-md border border-white/60 flex items-center justify-center transition-all duration-500 group-hover:bg-tertiary-container/70 group-hover:shadow-[0_0_30px_rgba(192,235,239,0.5)] blob-shape" style="animation-delay: 0s;">
+<span class="material-symbols-outlined text-tertiary text-4xl">auto_stories</span>
+</div>
+<span class="mt-6 font-label-sm text-primary text-center group-hover:text-tertiary transition-colors">Digital Archives</span>
+<span class="font-body-md text-sm text-on-surface-variant mt-2 text-center opacity-70">Past explorations</span>
+</a>
+<!-- Node 2 (Central) -->
+<a class="group relative z-10 flex flex-col items-center" href="#">
+<div class="w-40 h-40 rounded-blob bg-primary-container/50 backdrop-blur-md border border-white/80 flex items-center justify-center transition-all duration-500 group-hover:bg-primary-container/80 group-hover:scale-105 group-hover:shadow-[0_0_40px_rgba(167,243,208,0.6)] blob-shape" style="animation-delay: -2s;">
+<span class="material-symbols-outlined text-primary text-5xl">bubble_chart</span>
+</div>
+<span class="mt-6 font-label-sm text-primary text-center font-bold">The Main Hub</span>
+<span class="font-body-md text-sm text-on-surface-variant mt-2 text-center opacity-70">Return to center</span>
+</a>
+<!-- Node 3 -->
+<a class="group relative z-10 flex flex-col items-center" href="#">
+<div class="w-32 h-32 rounded-blob bg-surface-variant/50 backdrop-blur-md border border-white/60 flex items-center justify-center transition-all duration-500 group-hover:bg-surface-variant/80 group-hover:shadow-[0_0_30px_rgba(213,227,253,0.6)] blob-shape" style="animation-delay: -4s;">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl">history_edu</span>
+</div>
+<span class="mt-6 font-label-sm text-primary text-center group-hover:text-on-surface-variant transition-colors">Story Notes</span>
+<span class="font-body-md text-sm text-on-surface-variant mt-2 text-center opacity-70">Raw thoughts</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer Component from JSON -->
+<footer class="w-full py-12 flex flex-col md:flex-row justify-between items-center px-safe-margin max-w-7xl mx-auto opacity-80 mt-12 bg-transparent relative z-20">
+<div class="flex items-center gap-2 mb-4 md:mb-0">
+<span class="text-label-sm font-bold text-secondary font-label-sm">Suni</span>
+<span class="text-on-surface-variant dark:text-surface-variant font-body-md text-body-md text-sm">© 2024 Suni • Floating in the Ether</span>
+</div>
+<nav class="flex gap-6">
+<a class="text-on-surface-variant/60 dark:text-surface-variant/60 font-label-sm text-label-sm hover:text-secondary-fixed-dim transition-colors duration-500 hover:blur-none blur-sm-inactive" href="#">GitHub</a>
+<a class="text-on-surface-variant/60 dark:text-surface-variant/60 font-label-sm text-label-sm hover:text-secondary-fixed-dim transition-colors duration-500 hover:blur-none blur-sm-inactive" href="#">Email</a>
+<a class="text-on-surface-variant/60 dark:text-surface-variant/60 font-label-sm text-label-sm hover:text-secondary-fixed-dim transition-colors duration-500 hover:blur-none blur-sm-inactive" href="#">RSS</a>
+<a class="text-on-surface-variant/60 dark:text-surface-variant/60 font-label-sm text-label-sm hover:text-secondary-fixed-dim transition-colors duration-500 hover:blur-none blur-sm-inactive" href="#">Privacy</a>
+</nav>
+</footer>
+</body></html>

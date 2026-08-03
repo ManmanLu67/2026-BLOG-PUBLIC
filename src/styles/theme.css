@@ -1,0 +1,16 @@
+@theme {
+	/* Aligned with docs/design.md ecosystem tokens */
+	--color-primary: #173f3e;
+	--color-secondary: #729792;
+	--color-brand-secondary: #76c7cd;
+	--color-bg: transparent;
+	--color-border: #fff;
+	--color-brand: #60c8a9;
+	--color-card: #ffffff66;
+	--color-article: #ffffffcc;
+
+	--font-averia: 'Averia Gruesa Libre', sans-serif;
+	--font-sans:
+		'Noto Sans SC', 'PingFang SC', -apple-system, system-ui, 'Segoe UI', Roboto, Ubuntu, Cantarell, 'Noto Sans', sans-serif, BlinkMacSystemFont,
+		'Helvetica Neue', 'Hiragino Sans GB', 'Microsoft YaHei', Arial;
+}

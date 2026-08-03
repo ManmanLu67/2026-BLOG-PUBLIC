@@ -1,0 +1,302 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Suni Ecosystem - Projects</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Google Fonts: Hanken Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#729792",
+                        "error-container": "#ffdad6",
+                        "inverse-on-surface": "#eef8f3",
+                        "surface-dim": "#c8eee1",
+                        "primary-fixed": "#c8eee1",
+                        "secondary-fixed-dim": "#ffae42",
+                        "surface-variant": "#d0ebe2",
+                        "tertiary-container": "#b8e4e8",
+                        "on-secondary-container": "#ff8a3d",
+                        "primary": "#60c8a9",
+                        "surface-container-high": "#dceee6",
+                        "on-primary-fixed": "#173f3e",
+                        "surface-container-highest": "#d0ebe2",
+                        "secondary": "#ffae42",
+                        "inverse-surface": "#173f3e",
+                        "tertiary": "#76c7cd",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#173f3e",
+                        "surface-container-low": "#eef8f3",
+                        "on-secondary-fixed": "#5c3a10",
+                        "surface-tint": "#60c8a9",
+                        "on-primary-fixed-variant": "#173f3e",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-secondary-fixed-variant": "#e08a30",
+                        "surface": "#f7fbf9",
+                        "inverse-primary": "#a8e3cf",
+                        "on-background": "#173f3e",
+                        "surface-bright": "#f7fbf9",
+                        "primary-container": "#a8e3cf",
+                        "surface-container": "#e6f5ef",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#173f3e",
+                        "secondary-container": "#ffc078",
+                        "tertiary-fixed-dim": "#76c7cd",
+                        "error": "#ba1a1a",
+                        "secondary-fixed": "#ffe4c4",
+                        "outline-variant": "#b8d4ce",
+                        "on-primary-container": "#173f3e",
+                        "tertiary-fixed": "#b8e4e8",
+                        "primary-fixed-dim": "#a8e3cf",
+                        "on-tertiary-fixed-variant": "#4a7a7e",
+                        "outline": "#729792",
+                        "on-tertiary-container": "#5a9a9e",
+                        "background": "#f7fbf9"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "node-gap": "2rem",
+                        "safe-margin": "3rem",
+                        "container-padding": "1.5rem"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-sm": ["13px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background: radial-gradient(circle at center, var(--tw-colors-surface-bright) 0%, var(--tw-colors-background) 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Organic blob shapes */
+        .blob-shape-1 { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+        .blob-shape-2 { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+        .blob-shape-3 { border-radius: 50% 50% 60% 40% / 40% 60% 40% 60%; }
+        
+        /* Glassmorphism utilities */
+        .glass-panel {
+            background: linear-gradient(135deg, #f7fbf9 0%, #eef8f3 100%) 0%, rgba(167, 243, 208, 0.1) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(27, 107, 79, 0.05), inset 0 0 20px rgba(167, 243, 208, 0.2);
+        }
+
+        .glass-panel:hover {
+            box-shadow: 0 8px 32px 0 rgba(27, 107, 79, 0.1), inset 0 0 30px rgba(167, 243, 208, 0.4);
+        }
+
+        /* Connecting lines */
+        .svg-lines {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        
+        .connection-line {
+            stroke: rgba(139, 214, 180, 0.3);
+            stroke-width: 1.5;
+            fill: none;
+        }
+    </style>
+<style data-visual-diff-override>
+html, body {
+  background: #f7fbf9 !important;
+  background-image: none !important;
+}
+.ambient-glow { opacity: 0.15 !important; }
+</style></head>
+<body class="text-on-surface antialiased relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation (Mobile & Desktop) -->
+
+<!-- Side Navigation (Desktop Only) -->
+<aside class="fixed left-0 top-0 h-full w-72 flex flex-col p-8 z-40 hidden lg:flex bg-surface-container-low/60 backdrop-blur-xl border-r border-outline-variant/20 shadow-primary/5 shadow-2xl rounded-r-full pt-32">
+<div class="mb-12 flex flex-col items-center">
+<div class="w-24 h-24 rounded-full glass-panel mb-4 overflow-hidden relative blob-shape-1">
+<img class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A softly glowing abstract spherical art piece, evoking a dreamy, ethereal aesthetic with gentle mint and cyan tones, suspended in a bright minimalist light-mode environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABl73WhDvh626z8r1mV8RV2mr-OGAXjdPnNsl9JH3SicqFkwfchgGpE8OiZiysYolZrJTe3qwlQpRnPhVNd-33xZTUuvsBFZxtWHNYVPQad09kIbMdwWmK3Cvf7Q0BYDNTccQoLGKJVnHckipzqvZHe9h-NtvWu6fcpWg7R2HA43-BYKazic1Q1ZkjMELcsdq4C4losUGotFBK0HPE3rvLFzJcH1AO1lufNuE8xw3sE7Ls21wAsRp22w">
+</div>
+<h2 class="text-headline-md font-headline-md text-primary font-bold">Suni</h2>
+<p class="text-label-sm font-label-sm text-on-surface-variant mt-1">Digital Gardener</p>
+</div>
+<nav class="flex-1 flex flex-col space-y-4">
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full" href="#">
+<span class="material-symbols-outlined">bubble_chart</span>
+<span class="text-label-sm font-label-sm">Ecosystem</span>
+</a>
+<a class="flex items-center space-x-4 bg-primary-container/40 text-on-primary-container font-bold rounded-full py-3 px-6" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="text-label-sm font-label-sm">Archives</span>
+</a>
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full" href="#">
+<span class="material-symbols-outlined">history_edu</span>
+<span class="text-label-sm font-label-sm">Story</span>
+</a>
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full" href="#">
+<span class="material-symbols-outlined">info</span>
+<span class="text-label-sm font-label-sm">Colophon</span>
+</a>
+<a class="flex items-center space-x-4 text-on-surface-variant py-3 px-6 hover:translate-x-1 transition-transform hover:bg-primary-container/20 rounded-full" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-label-sm font-label-sm">Settings</span>
+</a>
+</nav>
+<button class="mt-auto glass-panel text-primary font-bold py-3 px-6 rounded-full text-label-sm font-label-sm hover:scale-105 transition-transform duration-500 blob-shape-2">
+            Get in Touch
+        </button>
+</aside>
+<!-- Main Canvas -->
+<main class="relative min-h-screen pt-32 pb-24 lg:pl-80 px-safe-margin z-10">
+<!-- Background SVG for lines -->
+<svg class="svg-lines" id="connection-canvas"><path d="M 524.7916870117188 400 Q 371.99481201171875 284 219.19793701171875 208" class="connection-line"></path><path d="M 524.7916870117188 400 Q 386.79168701171875 476 248.79168701171875 592" class="connection-line"></path><path d="M 524.7916870117188 400 Q 578.0000305175781 304 631.2083740234375 248" class="connection-line"></path><path d="M 524.7916870117188 400 Q 544.3958435058594 480 564 600" class="connection-line"></path><path d="M 524.7916870117188 400 Q 652.7969055175781 380 780.8021240234375 400" class="connection-line"></path><path d="M 524.7916870117188 400 Q 483.5937805175781 484 442.3958740234375 608" class="connection-line"></path><path d="M 524.7916870117188 400 Q 491.5937805175781 224 458.3958740234375 88" class="connection-line"></path></svg>
+<header class="mb-16 relative z-10 text-center lg:text-left">
+<h1 class="text-headline-lg font-headline-lg md:text-headline-lg text-primary mb-4">Projects Gallery</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl">Exploring digital ecosystems through ethereal interfaces and organic data structures. A collection of recent experiments.</p>
+</header>
+<!-- Organic Grid Layout -->
+<div class="relative w-full max-w-6xl mx-auto h-[800px]" id="project-nodes-container">
+<!-- Project Node 1 -->
+<article class="absolute top-[10%] left-[10%] w-64 h-64 glass-panel blob-shape-1 p-8 flex flex-col justify-center items-center text-center transition-all duration-700 hover:scale-110 z-20 group node-element" id="node-1">
+<div class="w-12 h-12 rounded-full bg-primary-container/50 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary">psychiatry</span>
+</div>
+<h3 class="text-headline-md font-headline-md text-on-primary-container mb-2">Flora UI</h3>
+<p class="text-body-md font-body-md text-on-surface-variant mb-4 opacity-80">Botanical interface design system.</p>
+<div class="flex space-x-2">
+<span class="text-[10px] uppercase tracking-wider text-primary font-bold">Figma</span>
+<span class="text-[10px] uppercase tracking-wider text-primary font-bold">React</span>
+</div>
+</article>
+<!-- Project Node 2 (Central/Large) -->
+<article class="absolute top-[30%] left-[40%] w-80 h-80 glass-panel blob-shape-3 p-10 flex flex-col justify-center items-center text-center transition-all duration-700 hover:scale-105 z-30 group shadow-[0_0_40px_rgba(167,243,208,0.4)] node-element" id="node-2">
+
+<h3 class="text-headline-lg font-headline-lg text-primary mb-3">Ether Flow</h3>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-6">A generative data visualization tool mapping organic growth patterns in network structures.</p>
+<div class="flex flex-wrap justify-center gap-2">
+<span class="px-3 py-1 bg-surface-container/50 rounded-full text-label-sm font-label-sm text-primary">WebGL</span>
+<span class="px-3 py-1 bg-surface-container/50 rounded-full text-label-sm font-label-sm text-primary">D3.js</span>
+<span class="px-3 py-1 bg-surface-container/50 rounded-full text-label-sm font-label-sm text-primary">Vue</span>
+</div>
+</article>
+<!-- Project Node 3 -->
+<article class="absolute top-[60%] left-[15%] w-56 h-56 glass-panel blob-shape-2 p-6 flex flex-col justify-center items-center text-center transition-all duration-700 hover:scale-110 z-20 group node-element" id="node-3">
+<span class="material-symbols-outlined text-tertiary mb-3 text-3xl">water_drop</span>
+<h3 class="text-headline-md font-headline-md text-on-primary-container mb-2 text-lg">Dew Point</h3>
+<p class="text-label-sm font-label-sm text-on-surface-variant opacity-80">Micro-interaction library.</p>
+</article>
+<!-- Project Node 4 -->
+<article class="absolute top-[15%] right-[15%] w-72 h-64 glass-panel blob-shape-1 p-8 flex flex-col justify-center items-center text-center transition-all duration-700 hover:scale-110 z-20 group node-element" id="node-4">
+<div class="w-full h-24 mb-4 rounded-3xl overflow-hidden opacity-60 mix-blend-multiply">
+<img class="w-full h-full object-cover" data-alt="A serene landscape visualization composed of geometric glass fragments, bathed in soft, high-key light with a dreamy, light-mode mint and cyan color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5sEdlUyCUPbz0e1TMlzLjQ_asytJRbX4lBu-c0VIWuPLSyOL2WU7RPzFxQ-dNNfARX_pp1KiZ9MVnPGcu3Ha3BIL_wsK2hqel3Hn6gq2oEp6tDCQOLE7OHCLFOYKo-2DiI8rrbPZO3ZIHot05BEratbESoLWn3RmA6POAZyemGfiyBLufVNipI7XZXtCEuCDCbOOytnYMLbufgY00xdM3PcNvcovQSEfgV41PvaGrRR1HWeZU1ojcew">
+</div>
+<h3 class="text-headline-md font-headline-md text-on-primary-container mb-1">Glassscape</h3>
+<p class="text-label-sm font-label-sm text-primary uppercase tracking-widest mt-2">Three.js</p>
+</article>
+<!-- Project Node 5 -->
+<article class="absolute bottom-[10%] right-[25%] w-60 h-60 glass-panel blob-shape-3 p-6 flex flex-col justify-center items-center text-center transition-all duration-700 hover:scale-110 z-20 group node-element" id="node-5">
+<span class="material-symbols-outlined text-primary mb-3 text-3xl">all_inclusive</span>
+<h3 class="text-headline-md font-headline-md text-on-primary-container mb-2 text-xl">Loop State</h3>
+<p class="text-body-md font-body-md text-on-surface-variant opacity-80 text-sm">Continuous animation states for UI.</p>
+</article>
+<!-- Small decorative nodes -->
+<div class="absolute top-[45%] right-[10%] w-20 h-20 glass-panel blob-shape-2 opacity-50 node-element" id="node-sm-1"></div>
+<div class="absolute bottom-[20%] left-[45%] w-16 h-16 glass-panel blob-shape-1 opacity-60 node-element" id="node-sm-2"></div>
+<div class="absolute top-[5%] left-[45%] w-24 h-24 glass-panel blob-shape-3 opacity-40 node-element" id="node-sm-3"></div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 flex flex-col md:flex-row justify-between items-center px-safe-margin max-w-7xl mx-auto opacity-80 relative z-10 lg:pl-80 mt-12">
+<div class="text-label-sm font-bold text-secondary mb-4 md:mb-0">
+            © 2024 Suni • Floating in the Ether
+        </div>
+<div class="flex space-x-6">
+<a class="text-label-sm font-label-sm text-on-surface-variant/60 dark:text-surface-variant/60 hover:text-secondary-fixed-dim transition-colors duration-500" href="#">GitHub</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant/60 dark:text-surface-variant/60 hover:text-secondary-fixed-dim transition-colors duration-500" href="#">Email</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant/60 dark:text-surface-variant/60 hover:text-secondary-fixed-dim transition-colors duration-500" href="#">RSS</a>
+<a class="text-label-sm font-label-sm text-on-surface-variant/60 dark:text-surface-variant/60 hover:text-secondary-fixed-dim transition-colors duration-500" href="#">Privacy</a>
+</div>
+</footer>
+<script>
+        // Simple script to draw connecting lines between nodes to mimic the image
+        document.addEventListener("DOMContentLoaded", () => {
+            const canvas = document.getElementById('connection-canvas');
+            const nodes = document.querySelectorAll('.node-element');
+            const centerNode = document.getElementById('node-2');
+            
+            if(!canvas || !centerNode) return;
+
+            function drawLines() {
+                // Clear existing lines
+                canvas.innerHTML = '';
+                
+                const containerRect = document.getElementById('project-nodes-container').getBoundingClientRect();
+                const centerRect = centerNode.getBoundingClientRect();
+                
+                const startX = centerRect.left + (centerRect.width / 2) - containerRect.left;
+                const startY = centerRect.top + (centerRect.height / 2) - containerRect.top;
+
+                nodes.forEach(node => {
+                    if (node.id === 'node-2') return; // Skip drawing line to itself
+                    
+                    const rect = node.getBoundingClientRect();
+                    const endX = rect.left + (rect.width / 2) - containerRect.left;
+                    const endY = rect.top + (rect.height / 2) - containerRect.top;
+                    
+                    // Add subtle curve
+                    const midX = (startX + endX) / 2;
+                    const midY = (startY + endY) / 2 - 20;
+
+                    const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                    path.setAttribute('d', `M ${startX} ${startY} Q ${midX} ${midY} ${endX} ${endY}`);
+                    path.setAttribute('class', 'connection-line');
+                    
+                    canvas.appendChild(path);
+                });
+            }
+
+            // Initial draw and redraw on resize
+            setTimeout(drawLines, 100);
+            window.addEventListener('resize', drawLines);
+        });
+    </script>
+
+
+</body></html>

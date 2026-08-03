@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Recent Articles - Suni.Garden</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-primary": "#8bd6b4",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#855316",
+                    "on-tertiary-fixed": "#002022",
+                    "on-tertiary-fixed-variant": "#244d50",
+                    "background": "#f8f9ff",
+                    "outline": "#6f7973",
+                    "inverse-surface": "#233144",
+                    "on-secondary-fixed": "#2c1600",
+                    "on-secondary-container": "#79490b",
+                    "outline-variant": "#bec9c2",
+                    "on-secondary": "#ffffff",
+                    "surface-variant": "#d5e3fd",
+                    "surface-dim": "#ccdbf4",
+                    "inverse-on-surface": "#ebf1ff",
+                    "surface-tint": "#1b6b4f",
+                    "on-background": "#0d1c2f",
+                    "surface-container-low": "#eff4ff",
+                    "primary-fixed": "#a6f2cf",
+                    "primary-fixed-dim": "#8bd6b4",
+                    "on-tertiary-container": "#436b6f",
+                    "on-primary-fixed": "#002115",
+                    "secondary-fixed-dim": "#fcb973",
+                    "on-secondary-fixed-variant": "#683c00",
+                    "primary": "#1b6b4f",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed": "#ffdcbd",
+                    "primary-container": "#a7f3d0",
+                    "surface-container-highest": "#d5e3fd",
+                    "surface-container": "#e6eeff",
+                    "surface-bright": "#f8f9ff",
+                    "on-error-container": "#93000a",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#ffbc76",
+                    "on-primary-fixed-variant": "#00513a",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed": "#c0eaee",
+                    "tertiary": "#3d6568",
+                    "on-primary-container": "#247156",
+                    "on-error": "#ffffff",
+                    "on-surface": "#0d1c2f",
+                    "surface": "#f8f9ff",
+                    "tertiary-container": "#c0ebef",
+                    "on-surface-variant": "#3f4943",
+                    "surface-container-high": "#dde9ff",
+                    "tertiary-fixed-dim": "#a4ced2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "node-gap": "2rem",
+                    "container-padding": "1.5rem",
+                    "safe-margin": "3rem"
+            },
+            "fontFamily": {
+                    "headline-md": [
+                            "Hanken Grotesk"
+                    ],
+                    "label-sm": [
+                            "Hanken Grotesk"
+                    ],
+                    "headline-lg-mobile": [
+                            "Hanken Grotesk"
+                    ],
+                    "headline-lg": [
+                            "Hanken Grotesk"
+                    ],
+                    "body-md": [
+                            "Hanken Grotesk"
+                    ],
+                    "body-lg": [
+                            "Hanken Grotesk"
+                    ]
+            },
+            "fontSize": {
+                    "headline-md": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.3",
+                                    "letterSpacing": "0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "label-sm": [
+                            "13px",
+                            {
+                                    "lineHeight": "1",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg-mobile": [
+                            "24px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-lg": [
+                            "32px",
+                            {
+                                    "lineHeight": "1.2",
+                                    "letterSpacing": "0.05em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "1.5",
+                                    "letterSpacing": "0px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "1.6",
+                                    "letterSpacing": "0.01em",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+    },
+        },
+      }
+    </script>
+<style>
+        body {
+            background: linear-gradient(135deg, #f8f9ff 0%, #eff4ff 100%);
+            min-height: 100vh;
+        }
+        
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 8px 32px 0 rgba(27, 107, 79, 0.05);
+        }
+
+        .timeline-line {
+            width: 1px;
+            background: linear-gradient(to bottom, transparent, rgba(139, 214, 180, 0.5) 10%, rgba(139, 214, 180, 0.5) 90%, transparent);
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            height: 100%;
+            z-index: 0;
+        }
+
+        @media (max-width: 768px) {
+            .timeline-line {
+                left: 24px;
+                transform: none;
+            }
+        }
+
+        .blob-shape-1 {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+            transition: all 0.5s ease;
+        }
+        
+        .blob-shape-1:hover {
+            border-radius: 40% 60% 70% 30% / 40% 70% 30% 60%;
+            transform: scale(1.02);
+            box-shadow: 0 12px 40px 0 rgba(27, 107, 79, 0.15);
+        }
+
+        .ambient-glow {
+            position: absolute;
+            width: 40vw;
+            height: 40vw;
+            background: radial-gradient(circle, rgba(167, 243, 208, 0.2) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        @keyframes living-glow {
+            0%, 100% { box-shadow: 0 0 6px currentColor; }
+            50% { box-shadow: 0 0 18px currentColor; }
+        }
+        .timeline-dot {
+            animation: living-glow 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="text-on-surface overflow-x-hidden font-body-md antialiased pb-12">
+<!-- Ambient Background Glows -->
+<div class="ambient-glow top-0 left-0"></div>
+<div class="ambient-glow bottom-0 right-0"></div>
+<!-- Top Navigation (Shared Component) -->
+<!-- Main Content Area -->
+<main class="mx-auto px-container-padding relative min-h-screen pt-8 max-w-7xl"><div class="flex flex-col md:flex-row gap-12 relative z-10">
+<!-- Sidebar -->
+<aside class="w-full md:w-80 flex-shrink-0">
+<div class="glass-panel p-8 blob-shape-1 sticky top-8">
+<!-- Profile Section -->
+<div class="text-center mb-8">
+<div class="w-24 h-24 mx-auto mb-4 rounded-full overflow-hidden border-2 border-primary/20">
+<img alt="Suni" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARvEpLre5WWa-PPHKA5-LncRrVZP9kPrEUP0wvP5rr4RgIVYv5wkZkYUjqOfdAt6WNXXNRuOHK_BDB0T8i8H8X-IqjOxN2eGfieH89lTfys1iHBQD6D2hg2zs1dvqj-ECsWoVgILTYqPCIekc4VB_ItYaK26h3mM7Z7zbPwHdi_1Jtn085ElJ349WUvlCeMnvRnWMinxOCcIMAbGbIHlsKfjAvftYCR3qvCOxvhAdG9k94RDZnsfofQw"/>
+</div>
+<h2 class="font-headline-md text-on-surface">Suni</h2>
+<p class="font-label-sm text-primary tracking-wider uppercase">Digital Gardener</p>
+</div>
+<!-- Navigation Links -->
+<nav class="flex flex-col gap-4 mb-8">
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-primary/10 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-body-lg">eco</span>
+<span class="font-label-sm uppercase tracking-wider">Ecosystem</span>
+</a>
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-primary/10 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-body-lg">inventory_2</span>
+<span class="font-label-sm uppercase tracking-wider">Archives</span>
+</a>
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-primary/10 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-body-lg">auto_stories</span>
+<span class="font-label-sm uppercase tracking-wider">Story</span>
+</a>
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-primary/10 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-body-lg">info</span>
+<span class="font-label-sm uppercase tracking-wider">Colophon</span>
+</a>
+<a class="flex items-center gap-3 p-3 rounded-lg hover:bg-primary/10 text-on-surface-variant hover:text-primary transition-colors group" href="#">
+<span class="material-symbols-outlined text-body-lg">settings</span>
+<span class="font-label-sm uppercase tracking-wider">Settings</span>
+</a>
+</nav>
+<!-- CTA Button -->
+<button class="w-full py-3 px-6 rounded-full bg-primary text-on-primary font-label-sm uppercase tracking-wider hover:bg-primary-fixed-dim transition-colors shadow-lg shadow-primary/20">
+        Get in Touch
+      </button>
+</div>
+</aside>
+<!-- Existing Content -->
+<div class="flex-1">
+<!-- Page Header -->
+<div class="text-center mb-16 relative z-10">
+<h1 class="font-headline-lg md:text-headline-lg text-headline-lg-mobile text-on-surface mb-4">Recent Articles</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Exploring thoughts, ideas, and reflections from the digital garden. Chronologically rooted, organically grown.</p>
+</div>
+<!-- Timeline Container -->
+<div class="relative py-8">
+<!-- Central Axis -->
+<div class="timeline-line hidden md:block"></div>
+<!-- Timeline Item 1 -->
+<div class="flex flex-col md:flex-row items-center justify-between mb-16 relative w-full group">
+<div class="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-1/2 md:-translate-y-1/2 z-10 mb-4 md:mb-0 hidden md:flex items-center justify-center w-12 h-12 rounded-full glass-panel border-primary/20 text-primary timeline-dot">
+<span class="material-symbols-outlined text-sm">eco</span>
+</div>
+<div class="w-full md:pr-12 md:text-right md:w-[48%]">
+<div class="blob-shape-1 glass-panel p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-40 h-40 bg-primary/20 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+<span class="font-label-sm text-label-sm text-tertiary mb-2 block uppercase tracking-wider">Oct 24, 2023</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-3 group-hover:text-primary transition-colors">Cultivating Curiosity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">How nurturing an inquisitive mindset in digital spaces leads to more robust personal knowledge management systems.</p>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-primary hover:text-tertiary transition-colors" href="#">
+              Read more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="hidden md:block"></div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="flex flex-col md:flex-row-reverse items-center justify-between mb-16 relative w-full group">
+<div class="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-1/2 md:-translate-y-1/2 z-10 mb-4 md:mb-0 hidden md:flex items-center justify-center w-12 h-12 rounded-full glass-panel border-tertiary/20 text-tertiary timeline-dot">
+<span class="material-symbols-outlined text-sm">nature</span>
+</div>
+<div class="w-full md:pl-12 md:w-[48%]">
+<div class="blob-shape-1 glass-panel p-8 relative overflow-hidden">
+<div class="absolute bottom-0 left-0 w-40 h-40 bg-primary-fixed/30 rounded-full blur-3xl -ml-20 -mb-20 pointer-events-none"></div>
+<span class="font-label-sm text-label-sm text-tertiary mb-2 block uppercase tracking-wider">Sep 15, 2023</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-3 group-hover:text-tertiary transition-colors">Digital Silviculture</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Applying principles of forestry to the management and growth of vast, interconnected digital information landscapes.</p>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-tertiary hover:text-primary transition-colors" href="#">
+              Read more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="hidden md:block"></div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="flex flex-col md:flex-row items-center justify-between mb-12 relative w-full group">
+<div class="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-1/2 md:-translate-y-1/2 z-10 mb-4 md:mb-0 hidden md:flex items-center justify-center w-12 h-12 rounded-full glass-panel border-secondary/20 text-secondary timeline-dot">
+<span class="material-symbols-outlined text-sm">psychology</span>
+</div>
+<div class="w-full md:pr-12 md:text-right md:w-[48%]">
+<div class="blob-shape-1 glass-panel p-8 relative overflow-hidden">
+<div class="absolute top-1/2 right-1/2 w-48 h-48 bg-primary-container/20 rounded-full blur-3xl pointer-events-none transform translate-x-1/2 -translate-y-1/2"></div>
+<span class="font-label-sm text-label-sm text-secondary mb-2 block uppercase tracking-wider">Aug 02, 2023</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-surface mb-3 group-hover:text-secondary transition-colors">The Ethics of Interface</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Examining the moral responsibilities designers hold when crafting interfaces that direct human attention and behavior.</p>
+<a class="inline-flex items-center gap-2 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">
+              Read more <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="hidden md:block"></div>
+</div>
+<!-- Load More Indicator -->
+<div class="flex justify-center mt-16 relative z-10">
+<button class="glass-panel px-8 py-4 rounded-full font-label-sm text-label-sm text-primary hover:bg-surface-variant transition-colors flex items-center gap-2 group">
+<span class="material-symbols-outlined group-hover:animate-bounce">keyboard_arrow_down</span>
+          Load Older Roots
+        </button>
+</div>
+</div>
+</div>
+</div></main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-transparent w-full py-safe-margin bg-gradient-to-t from-surface-container-low to-transparent mt-24">
+<div class="flex flex-col md:flex-row justify-between items-center px-container-padding gap-4 max-w-7xl mx-auto">
+<div class="font-headline-md text-headline-md text-primary opacity-80 hover:opacity-100 transition-opacity">
+                Suni.Garden
+            </div>
+<div class="font-label-sm text-label-sm text-tertiary">
+                © 2024 Cultivated by Suni
+            </div>
+<nav class="flex gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Privacy</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Contact</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">RSS</a>
+</nav>
+</div>
+</footer>
+</body></html>

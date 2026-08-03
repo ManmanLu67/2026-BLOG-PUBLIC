@@ -1,0 +1,14 @@
+export const INIT_DELAY = 0.3
+export const ANIMATION_DELAY = 0.1
+export const BLOG_SLUG_KEY = process.env.BLOG_SLUG_KEY || ''
+
+/**
+ * GitHub 仓库配置
+ */
+export const GITHUB_CONFIG = {
+	OWNER: process.env.NEXT_PUBLIC_GITHUB_OWNER || 'YOUR_GITHUB_OWNER',
+	REPO: process.env.NEXT_PUBLIC_GITHUB_REPO || 'YOUR_BLOG_REPO',
+	BRANCH: process.env.NEXT_PUBLIC_GITHUB_BRANCH || 'main',
+	APP_ID: process.env.NEXT_PUBLIC_GITHUB_APP_ID || '-',
+	ENCRYPT_KEY: process.env.NEXT_PUBLIC_GITHUB_ENCRYPT_KEY || 'change-me',
+} as const
