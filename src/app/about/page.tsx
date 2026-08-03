@@ -175,7 +175,7 @@ export default function Page() {
 							className='about-social__btn' aria-label='GitHub'>
 							<GithubInkSVG className='about-social__github' />
 						</motion.a>
-						<WaterDropLikeButton slug='open-source' delay={0} />
+						<WaterDropLikeButton slug='manmanlu67-about' delay={0} />
 					</div>
 				</div>
 			</PageWithRail>
