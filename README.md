@@ -14,10 +14,8 @@ pnpm build
 
 | Doc | What |
 |-----|------|
-| [`AGENTS.md`](./AGENTS.md) | Stack, key paths, scripts |
 | [`docs/deploy.md`](./docs/deploy.md) | GitHub App + Vercel / Cloudflare env |
 | [`docs/design.md`](./docs/design.md) | Design tokens |
-| [`docs/progress-report.md`](./docs/progress-report.md) | Progress / gaps |
 
 ## Config (CMS)
 
@@ -30,9 +28,6 @@ Music: upload tracks in site settings; with tracks enabled, click the homepage s
 - Posts: `public/blogs/{slug}/` + `index.json`
 - Site config: `src/config/site-content.json`
 - Runtime static: `public/` (including `public/music/`)
-- Doc / review screenshots: `docs/assets/`
-- Stitch archive: `design-archive/` (tracked)
-- Old Vite snapshot: `reference/` (local optional, gitignored)
 
 ## License
 

@@ -47,5 +47,11 @@ next-env.d.ts
 # vscode
 .history/
 
-# local-only archives (keep on disk, do not track)
+# local-only / non-runtime (public repo)
 /reference/
+/.agents/
+/design-archive/
+/.vscode/
+/AGENTS.md
+/docs/progress-report.md
+/scripts/visual-diff.mjs

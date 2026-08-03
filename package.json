@@ -8,7 +8,6 @@
     "bird-particles": "node scripts/gen-bird-particles.js",
     "build": "next build",
     "start": "next start",
-    "visual-diff": "node scripts/visual-diff.mjs",
     "build:cf": "opennextjs-cloudflare build",
     "preview": "opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare deploy",
