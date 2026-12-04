@@ -1,5 +1,32 @@
 [
 	{
+		"name": "MealMeow",
+		"year": 2026,
+		"description": "宠物陪伴式三餐打卡小程序：按饭点记录，并结算饥饿与连续天数（微信小程序 + 云函数）。",
+		"image": "https://opengraph.githubassets.com/1/ManmanLu67/MealMeow",
+		"url": "https://github.com/ManmanLu67/MealMeow",
+		"tags": ["TypeScript", "WeChat", "Check-in"],
+		"github": "https://github.com/ManmanLu67/MealMeow"
+	},
+	{
+		"name": "peng",
+		"year": 2026,
+		"description": "把难懂的中文改写成当前水平能读懂的说法（i+1）。",
+		"image": "https://opengraph.githubassets.com/1/ManmanLu67/peng",
+		"url": "https://peng-taupe.vercel.app",
+		"tags": ["JavaScript", "Chinese", "i+1"],
+		"github": "https://github.com/ManmanLu67/peng"
+	},
+	{
+		"name": "rs-catalog-globe",
+		"year": 2026,
+		"description": "可插拔遥感目录：在 Cesium 三维地球上加载影像、地形和 3D Tiles，并做时序对比。",
+		"image": "https://opengraph.githubassets.com/1/ManmanLu67/rs-catalog-globe",
+		"url": "https://github.com/ManmanLu67/rs-catalog-globe",
+		"tags": ["Python", "Remote Sensing", "Cesium"],
+		"github": "https://github.com/ManmanLu67/rs-catalog-globe"
+	},
+	{
 		"name": "2026-BLOG-PUBLIC",
 		"year": 2026,
 		"description": "Serverless blog + Ecosystem Lab homepage（基于开源 blog 模板，无需自建服务器即可写与管理内容）。",
